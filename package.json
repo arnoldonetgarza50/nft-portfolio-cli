@@ -1,0 +1,10 @@
+{
+  "name": "nft-portfolio-cli",
+  "version": "1.0.0",
+  "description": "CLI tool that aggregates NFT holdings, tracks prices, and monitors market trends across multiple chains. Users can get real-time stats and alerts on NFT collections in one centralized dashboard.",
+  "main": "bin/autoinit.js",
+  "bin": { "autoinit": "./bin/autoinit.js" },
+  "scripts": { "start": "node bin/autoinit.js" },
+  "dependencies": { "axios": "^1.6.2", "inquirer": "^9.2.0" },
+  "license": "MIT"
+}
